@@ -15,10 +15,10 @@ I’m seeking an internship in embedded AI or robotics.</p>
 
 ## Monocular Depth Lab
 
-<a href="https://github.com/otmaniamine/monocular-depth-lab"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/depth-lab-dark.svg">
   <img src="assets/depth-lab-light.svg" width="100%" alt="Monocular Depth Lab. An input photo, an estimated depth map, and an annotated result for offline inspection.">
-</picture></a>
+</picture>
 
 I built a CPU-based pipeline that estimates depth from photos and video and uses the estimates to reconstruct visible surfaces in 3D. The lab compares pretrained Depth Anything V2 and MiDaS models and includes offline computer vision demos.
 
