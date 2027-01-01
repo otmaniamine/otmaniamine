@@ -13,17 +13,6 @@ I’m seeking an internship in embedded AI or robotics.</p>
   <a href="https://otmani-amine.framer.website/"><img src="assets/portfolio.svg" height="36" alt="Portfolio"></a>
 </p>
 
-## Monocular Depth Lab
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/depth-lab-dark.svg">
-  <img src="assets/depth-lab-light.svg" width="100%" alt="Monocular Depth Lab. An input photo, an estimated depth map, and an annotated result for offline inspection.">
-</picture>
-
-I built a CPU-based pipeline that estimates depth from photos and video and uses the estimates to reconstruct visible surfaces in 3D. The lab compares pretrained Depth Anything V2 and MiDaS models and includes offline computer vision demos.
-
-[Code and demos](https://github.com/otmaniamine/monocular-depth-lab) · [Demo photo by Freek Wolsink](https://www.pexels.com/photo/industrial-warehouse-with-stacked-cardboard-boxes-34221998/)
-
 ## Research and robotics
 
 <table>
